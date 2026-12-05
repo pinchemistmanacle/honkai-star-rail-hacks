@@ -1,0 +1,15 @@
+{
+  "build": "he39-5fda4d",
+  "stack": [
+    "python",
+    "bash",
+    "rust"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 252,
+  "mark": "page-he39-5fda4d"
+}
